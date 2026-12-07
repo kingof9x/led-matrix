@@ -242,6 +242,7 @@ jobs:
           name: led_mon.exe
           path: dist/led_mon.exe
           if-no-files-found: error
+          retention-days: 7
 
       - name: Upload installer
         uses: actions/upload-artifact@v4
@@ -249,6 +250,7 @@ jobs:
           name: led_mon-setup.exe
           path: dist/led_mon-setup.exe
           if-no-files-found: error
+          retention-days: 7
 
       # A v* tag, or a manual run with a version, publishes a GitHub Release (in the repository that ran it).
       # The file names stay the same in every release so the README's "latest" download links keep working.
