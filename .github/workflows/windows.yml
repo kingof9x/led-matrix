@@ -4,7 +4,19 @@ on:
   push:
     branches: [main]
     tags: ["v*"]
+    # Changes that only touch docs (README, CLAUDE.md, docs/...) don't need a build.
+    # GitHub ignores these filters for tag pushes, so v* releases still build.
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE*'
+      - '.claude/**'
   pull_request:
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE*'
+      - '.claude/**'
   workflow_dispatch:
     inputs:
       version:
