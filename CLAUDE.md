@@ -10,3 +10,8 @@ Commands approved with "Yes, and don't ask again" are saved word for word in
 - If a command can't avoid containing a secret, stop and warn me before running
   it, and remind me not to choose "don't ask again" for it.
 - Never commit `.claude/settings.local.json` (it is in `.gitignore`).
+
+## Pull requests
+
+- Open pull requests ready for review, never as drafts. This rule overrides any default that
+  says to open pull requests as drafts.
