@@ -3,7 +3,9 @@
 Ready-to-send pull requests for [MidnightJava/led-matrix](https://github.com/MidnightJava/led-matrix),
 the Linux LED Matrix system monitor this fork ports to Windows. Each one is an `upstream/...`
 branch in this fork. They all sit on upstream `main` as it is now (`6c958b6`, 2026-08-24; nothing
-new upstream since), and on each one `pytest` passes on Linux (checked 2026-12-24).
+new upstream since). On the last branch, which holds all of them, `pytest` on Linux passes 143
+tests; one more (`test_monitor_shows_preview_and_reloads`) needs the PortAudio library, which
+the check machine didn't have, and fails the same way on `upstream/5-fps-counter` (checked 2026-12-24).
 
 Nothing has been sent upstream yet. The developer sends them after the tests below.
 
